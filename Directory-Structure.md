@@ -139,16 +139,18 @@
 │   │   ├── Credentials.dart
 │   │   ├── Home.dart
 │   │   ├── Settings.dart
+│   │   ├── Template.dart
 │   │   └── Tutorial.dart
 │   └── viewmodel
 │       ├── CredentialsViewModel.dart
 │       ├── HomeViewModel.dart
 │       ├── SettingsViewModel.dart
+│       ├── TemplateViewModel.dart
 │       └── TutorialViewModel.dart
 ├── pubspec.lock
 ├── pubspec.yaml
 └── test
     └── widget_test.dart
 
-54 directories, 93 files
+54 directories, 95 files
 ```

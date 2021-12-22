@@ -1,3 +1,3 @@
 ## :octocat: Description :octocat:
 Mobile app to use createstructure service
-![createstructure/app-createstructure](https://opengraph.githubassets.com/9bda88096498224e6a310cefe7eb0ef845caf27cf7f8c8af34241b1b4113fe05/createstructure/app-createstructure)
+![createstructure/app-createstructure](https://opengraph.githubassets.com/fa077b40f78e5fb4b8589cafcde84bdf8dde2f6f2fea2a3f732969c176f99863/createstructure/app-createstructure)
