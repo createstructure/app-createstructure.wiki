@@ -62,6 +62,7 @@
 ├── assets
 │   └── images
 │       ├── GitHub.png
+│       ├── networkError.png
 │       ├── settings.png
 │       ├── token.png
 │       └── use.png
@@ -133,17 +134,20 @@
 │   ├── main.dart
 │   ├── model
 │   │   ├── Answers.dart
+│   │   ├── NetworkCheck.dart
 │   │   ├── SettingsData.dart
 │   │   └── SettingsType.dart
 │   ├── view
 │   │   ├── Credentials.dart
 │   │   ├── Home.dart
+│   │   ├── NoNetwork.dart
 │   │   ├── Settings.dart
 │   │   ├── Template.dart
 │   │   └── Tutorial.dart
 │   └── viewmodel
 │       ├── CredentialsViewModel.dart
 │       ├── HomeViewModel.dart
+│       ├── NoNetworkViewModel.dart
 │       ├── SettingsViewModel.dart
 │       ├── TemplateViewModel.dart
 │       └── TutorialViewModel.dart
@@ -152,5 +156,5 @@
 └── test
     └── widget_test.dart
 
-54 directories, 95 files
+54 directories, 99 files
 ```
