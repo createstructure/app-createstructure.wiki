@@ -62,6 +62,10 @@
 ├── assets
 │   └── images
 │       ├── GitHub.png
+│       ├── autoLogin.png
+│       ├── login.png
+│       ├── loginError.png
+│       ├── manualLogin.png
 │       ├── networkError.png
 │       ├── settings.png
 │       ├── token.png
@@ -133,20 +137,28 @@
 │   │   └── app_it.arb
 │   ├── main.dart
 │   ├── model
+│   │   ├── Account.dart
 │   │   ├── Answers.dart
+│   │   ├── InAppBrowserWithEndingLink.dart
 │   │   ├── NetworkCheck.dart
 │   │   ├── SettingsData.dart
 │   │   └── SettingsType.dart
 │   ├── view
+│   │   ├── AutoLogin.dart
 │   │   ├── Credentials.dart
 │   │   ├── Home.dart
+│   │   ├── Login.dart
+│   │   ├── ManualLogin.dart
 │   │   ├── NoNetwork.dart
 │   │   ├── Settings.dart
 │   │   ├── Template.dart
 │   │   └── Tutorial.dart
 │   └── viewmodel
+│       ├── AutoLoginViewModel.dart
 │       ├── CredentialsViewModel.dart
 │       ├── HomeViewModel.dart
+│       ├── LoginViewModel.dart
+│       ├── ManualLoginViewModel.dart
 │       ├── NoNetworkViewModel.dart
 │       ├── SettingsViewModel.dart
 │       ├── TemplateViewModel.dart
@@ -156,5 +168,5 @@
 └── test
     └── widget_test.dart
 
-54 directories, 99 files
+54 directories, 111 files
 ```
