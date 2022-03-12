@@ -74,6 +74,7 @@
 │   ├── CHANGELOG.md
 │   ├── LICENSE
 │   ├── README.md
+│   ├── app-createstructure-Class-UML.svg
 │   └── app-createstructure.drawio
 ├── icon
 │   └── createstructure.png
@@ -170,5 +171,5 @@
 └── test
     └── widget_test.dart
 
-54 directories, 113 files
+54 directories, 114 files
 ```
