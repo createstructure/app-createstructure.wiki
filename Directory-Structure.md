@@ -73,7 +73,8 @@
 ├── docs # documentation
 │   ├── CHANGELOG.md
 │   ├── LICENSE
-│   └── README.md
+│   ├── README.md
+│   └── app-createstructure.drawio
 ├── icon
 │   └── createstructure.png
 ├── ios
@@ -169,5 +170,5 @@
 └── test
     └── widget_test.dart
 
-54 directories, 112 files
+54 directories, 113 files
 ```
