@@ -134,6 +134,11 @@
 │           └── WorkspaceSettings.xcsettings
 ├── l10n.yaml
 ├── lib
+│   ├── generated
+│   │   ├── intl
+│   │   │   ├── messages_all.dart
+│   │   │   └── messages_en.dart
+│   │   └── l10n.dart
 │   ├── l10n
 │   │   ├── app_en.arb
 │   │   └── app_it.arb
@@ -148,7 +153,7 @@
 │   │   └── SettingsType.dart
 │   ├── view
 │   │   ├── AutoLogin.dart
-│   │   ├── Credentials.dart
+│   │   ├── Credits.dart
 │   │   ├── Home.dart
 │   │   ├── Login.dart
 │   │   ├── ManualLogin.dart
@@ -171,5 +176,5 @@
 └── test
     └── widget_test.dart
 
-54 directories, 114 files
+56 directories, 117 files
 ```
