@@ -2,7 +2,8 @@
 
 ```
 ../repo
-├── Gemfile
+├── README.md
+├── analysis_options.yaml
 ├── android
 │   ├── app
 │   │   ├── build.gradle
@@ -15,25 +16,12 @@
 │   │       │   │   └── it
 │   │       │   │       └── castellanidavide
 │   │       │   │           └── createstructure
-│   │       │   │               └── createstructure
-│   │       │   │                   └── MainActivity.kt
+│   │       │   │               └── MainActivity.kt
 │   │       │   └── res
 │   │       │       ├── drawable
-│   │       │       │   ├── background.png
 │   │       │       │   └── launch_background.xml
-│   │       │       ├── drawable-hdpi
-│   │       │       │   └── splash.png
-│   │       │       ├── drawable-mdpi
-│   │       │       │   └── splash.png
 │   │       │       ├── drawable-v21
-│   │       │       │   ├── background.png
 │   │       │       │   └── launch_background.xml
-│   │       │       ├── drawable-xhdpi
-│   │       │       │   └── splash.png
-│   │       │       ├── drawable-xxhdpi
-│   │       │       │   └── splash.png
-│   │       │       ├── drawable-xxxhdpi
-│   │       │       │   └── splash.png
 │   │       │       ├── mipmap-hdpi
 │   │       │       │   └── ic_launcher.png
 │   │       │       ├── mipmap-mdpi
@@ -46,9 +34,7 @@
 │   │       │       │   └── ic_launcher.png
 │   │       │       ├── values
 │   │       │       │   └── styles.xml
-│   │       │       ├── values-night
-│   │       │       │   └── styles.xml
-│   │       │       └── values-night-v31
+│   │       │       └── values-night
 │   │       │           └── styles.xml
 │   │       └── profile
 │   │           └── AndroidManifest.xml
@@ -57,8 +43,7 @@
 │   │   └── wrapper
 │   │       └── gradle-wrapper.properties
 │   ├── gradle.properties
-│   ├── settings.gradle
-│   └── settings_aar.gradle
+│   └── settings.gradle
 ├── assets
 │   └── images
 │       ├── GitHub.png
@@ -103,9 +88,6 @@
 │   │   │   │   ├── Icon-App-76x76@1x.png
 │   │   │   │   ├── Icon-App-76x76@2x.png
 │   │   │   │   └── Icon-App-83.5x83.5@2x.png
-│   │   │   ├── LaunchBackground.imageset
-│   │   │   │   ├── Contents.json
-│   │   │   │   └── background.png
 │   │   │   └── LaunchImage.imageset
 │   │   │       ├── Contents.json
 │   │   │       ├── LaunchImage.png
@@ -127,11 +109,13 @@
 │   │   └── xcshareddata
 │   │       └── xcschemes
 │   │           └── Runner.xcscheme
-│   └── Runner.xcworkspace
-│       ├── contents.xcworkspacedata
-│       └── xcshareddata
-│           ├── IDEWorkspaceChecks.plist
-│           └── WorkspaceSettings.xcsettings
+│   ├── Runner.xcworkspace
+│   │   ├── contents.xcworkspacedata
+│   │   └── xcshareddata
+│   │       ├── IDEWorkspaceChecks.plist
+│   │       └── WorkspaceSettings.xcsettings
+│   └── RunnerTests
+│       └── RunnerTests.swift
 ├── l10n.yaml
 ├── lib
 │   ├── generated
@@ -171,10 +155,92 @@
 │       ├── SettingsViewModel.dart
 │       ├── TemplateViewModel.dart
 │       └── TutorialViewModel.dart
+├── linux
+│   ├── CMakeLists.txt
+│   ├── flutter
+│   │   ├── CMakeLists.txt
+│   │   ├── generated_plugin_registrant.cc
+│   │   ├── generated_plugin_registrant.h
+│   │   └── generated_plugins.cmake
+│   ├── main.cc
+│   ├── my_application.cc
+│   └── my_application.h
+├── macos
+│   ├── Flutter
+│   │   ├── Flutter-Debug.xcconfig
+│   │   ├── Flutter-Release.xcconfig
+│   │   └── GeneratedPluginRegistrant.swift
+│   ├── Runner
+│   │   ├── AppDelegate.swift
+│   │   ├── Assets.xcassets
+│   │   │   └── AppIcon.appiconset
+│   │   │       ├── Contents.json
+│   │   │       ├── app_icon_1024.png
+│   │   │       ├── app_icon_128.png
+│   │   │       ├── app_icon_16.png
+│   │   │       ├── app_icon_256.png
+│   │   │       ├── app_icon_32.png
+│   │   │       ├── app_icon_512.png
+│   │   │       └── app_icon_64.png
+│   │   ├── Base.lproj
+│   │   │   └── MainMenu.xib
+│   │   ├── Configs
+│   │   │   ├── AppInfo.xcconfig
+│   │   │   ├── Debug.xcconfig
+│   │   │   ├── Release.xcconfig
+│   │   │   └── Warnings.xcconfig
+│   │   ├── DebugProfile.entitlements
+│   │   ├── Info.plist
+│   │   ├── MainFlutterWindow.swift
+│   │   └── Release.entitlements
+│   ├── Runner.xcodeproj
+│   │   ├── project.pbxproj
+│   │   ├── project.xcworkspace
+│   │   │   └── xcshareddata
+│   │   │       └── IDEWorkspaceChecks.plist
+│   │   └── xcshareddata
+│   │       └── xcschemes
+│   │           └── Runner.xcscheme
+│   ├── Runner.xcworkspace
+│   │   ├── contents.xcworkspacedata
+│   │   └── xcshareddata
+│   │       └── IDEWorkspaceChecks.plist
+│   └── RunnerTests
+│       └── RunnerTests.swift
 ├── pubspec.lock
 ├── pubspec.yaml
-└── test
-    └── widget_test.dart
+├── test
+│   └── widget_test.dart
+├── web
+│   ├── favicon.png
+│   ├── icons
+│   │   ├── Icon-192.png
+│   │   ├── Icon-512.png
+│   │   ├── Icon-maskable-192.png
+│   │   └── Icon-maskable-512.png
+│   ├── index.html
+│   └── manifest.json
+└── windows
+    ├── CMakeLists.txt
+    ├── flutter
+    │   ├── CMakeLists.txt
+    │   ├── generated_plugin_registrant.cc
+    │   ├── generated_plugin_registrant.h
+    │   └── generated_plugins.cmake
+    └── runner
+        ├── CMakeLists.txt
+        ├── Runner.rc
+        ├── flutter_window.cpp
+        ├── flutter_window.h
+        ├── main.cpp
+        ├── resource.h
+        ├── resources
+        │   └── app_icon.ico
+        ├── runner.exe.manifest
+        ├── utils.cpp
+        ├── utils.h
+        ├── win32_window.cpp
+        └── win32_window.h
 
-56 directories, 117 files
+72 directories, 167 files
 ```
